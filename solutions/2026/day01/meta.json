@@ -1,0 +1,7 @@
+{
+  "title": "Dusty Shed",
+  "description": "Count container ID frequencies and identify the most and least common IDs.",
+  "writeup": "## Approach\n\nParse the input into integers and count occurrences using a Counter. The frequency table is then used to identify the IDs with the highest and lowest counts.\n\n## Part 1\n\nUse `Counter.most_common(3)` to retrieve the three most frequent IDs and multiply them together.\n\n## Part 2\n\nTake the last three entries from `Counter.most_common()` to get the least frequent IDs and multiply them together.",
+  "tags": ["counter", "frequency-analysis"],
+  "stars": 2
+}

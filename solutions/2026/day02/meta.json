@@ -1,0 +1,7 @@
+{
+  "title": "Fulminating Farmland",
+  "description": "Find out how far a Farming robot can go.",
+  "writeup": "## Approach\n\n\nThe waypoint colors repeat forever as roygbv. The robot starts at r and each instruction moves it forward to the next occurrence of that color.\n\n## Part 1\n\nSimulate the program directly. For each instruction, find the distance from the current color to the target color in the cycle, add it to the total, and update the current position.\n\n## Part 2\n\n\nRearrange the instructions to maximize distance. At each step, choose the remaining color that would move the robot the furthest from its current color. In the implementation, this is equivalent to sorting the instructions by preference order (rvbgyo) and then simulating the resulting program.",
+  "tags": ["simulation", "greedy", "sorting"],
+  "stars": 2
+}

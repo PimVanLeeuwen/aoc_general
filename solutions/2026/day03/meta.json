@@ -1,0 +1,7 @@
+{
+  "title": "Foggy Forest",
+  "description": "Count squares whose four corners all contain trees, including rotated squares.",
+  "writeup": "## Approach\n\n## Part 1\n\nTreat each tree as the top-left corner of a possible square. For each possible side length, check whether the other three corners contain trees and count the square when they do.\n\n## Part 2\n\nTreat each pair of trees as two corners of a possible square. Rotate that by 90 degrees to calculate the other two corners, then check whether both are trees.",
+  "tags": ["geometry", "grid", "coordinate-geometry"],
+  "stars": 2
+}

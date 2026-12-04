@@ -1,0 +1,7 @@
+{
+  "title": "Perilous Pier",
+  "description": "Find the shortest repeating instructions that reproduce each damaged barcode.",
+  "writeup": "## Approach\n\nCreate a function to find minimum instruction length for each barcode. For this we loop over length of the instruction starting with the lowest (1). Then we just go over the barcode and try to map it to this length, every ? is free, every color is possible if not yet in the instruction. If we find a contradiction (a color r that needs to be at place 2 while there already must be an o there), break and we need to try longer instruction. \n\n## Part 1\n\n Use this above function on every barcode and sum the results.\n\n## Part 2\n\nRemove all the linebreaks, the method from before still works so use that to get the answer.",
+  "tags": ["minimal sub-strings", "periodicity"],
+  "stars": 2
+}

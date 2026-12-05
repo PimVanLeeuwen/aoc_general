@@ -1,0 +1,7 @@
+{
+  "title": "Rhythmic Factory",
+  "description": "Find every value a fancy microwave can display using its unusual buttons.",
+  "writeup": "## Approach\n\nParse each button into a function from the displayed value to the new value.\n\n## Part 1\n\nRecursive DFS of depth 3 from 0, adding every visited value to a set, then sum the set.\n\n## Part 2\n\nIterative DFS with a stack and a seen set, skipping results above 9999. Sum all seen values.",
+  "tags": ["dfs", "bfs", "parsing", "simulation"],
+  "stars": 2
+}

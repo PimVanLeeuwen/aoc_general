@@ -1,0 +1,7 @@
+{
+  "title": "Obscured Airfield",
+  "description": "Find the center light and flip the grid until we get the target coordinates.",
+  "writeup": "## Approach\n\nParse the instructions into a graph, adding each wire in both directions.\n\n## Part 1\n\nStart a breadth-first search from the four corner lights. In a square grid, the light farthest from its nearest corner is the center, so the final light reached is the answer.\n\n## Part 2\n\nRun breadth-first searches from two adjacent corners. Their distances to each light determine its coordinates in a grid. Try each rotation and reflection, then translate the grid so light 1 matches its given coordinate. Keep the orientation where lights 2 and 3 also match, and return light 2026's coordinates.",
+  "tags": ["graph", "bfs", "grid", "coordinate-geometry"],
+  "stars": 2
+}

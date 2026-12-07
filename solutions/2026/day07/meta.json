@@ -1,0 +1,7 @@
+{
+  "title": "Lava Flows",
+  "description": "Use coordinate constraints to locate the shovel and the buried X.",
+  "writeup": "## Approach\n\nGive each location an unknown coordinate and turn every instruction into a constraint.\n\n## Part 1\n\nAsk Z3 to solve the constraints and return the shovel's coordinates.\n\n## Part 2\n\nUse the same model to find the coordinates of X.",
+  "tags": ["coordinates", "constraints", "z3"],
+  "stars": 2
+}

@@ -1,0 +1,7 @@
+{
+  "title": "Word Pass",
+  "description": "Generate a password from a seed by appending reversed slices.",
+  "writeup": "## Approach\n\nEach step appends a reversed slice of the existing string.\n\n## Part 1\n\nExtend the string directly until it contains the password, then return the requested slice.\n\n## Part 2\n\nAdd 100000000000000 to the password start. For each requested character, use math to find the step that appended it. Map its position back through the reversed slice and repeat until it reaches the original seed, avoiding construction of the huge string.",
+  "tags": ["simulation", "math", "strings"],
+  "stars": 2
+}

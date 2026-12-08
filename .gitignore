@@ -188,6 +188,7 @@ cython_debug/
 .idea/**/usage.statistics.xml
 .idea/**/dictionaries
 .idea/**/shelf
+.idea
 
 # Abstra
 # Abstra is an AI-powered process automation framework.

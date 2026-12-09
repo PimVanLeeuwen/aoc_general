@@ -1,0 +1,7 @@
+{
+  "title": "Peaceful Parlor",
+  "description": "Deduce damaged PCB trace shapes, then complete a single closed loop.",
+  "writeup": "## Approach\n\nModel each non-obstruction tile as one of six shapes (`|`, `-`, `F`, `7`, `L`, `J`) and enforce neighbor connectivity.\n\n## Part 1\n\nRun iterative filling on candidate shapes for each tile: remove any shape that cannot match neighbors, repeat until stable, then sum print cost only for tiles with exactly one remaining shape.\n\n## Part 2\n\nStart from the part 1 candidates and encode the remaining choices in Z3 with one boolean per (tile, shape) and an exactly-one constraint per tile. Add edge constraints so directional connections match, solve, and if the model has multiple connected components, add constraints that force links and solve again until a single connected loop is found.",
+  "tags": ["grid", "constraints", "z3", "graph-connectivity"],
+  "stars": 2
+}

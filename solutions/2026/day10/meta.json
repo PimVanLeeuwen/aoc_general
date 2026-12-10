@@ -1,0 +1,7 @@
+{
+  "title": "Icy Expanse",
+  "description": "Guide groups of robots to shelters while minimizing instructions.",
+  "writeup": "## Approach\n\nTreat each region as a grid of walkable tiles and solve it independently, then multiply the minimum instruction counts.\n\n## Part 1\n\nUse breadth-first search to find distances from each robot to reachable shelters. Recursively assign robots to distinct shelters and take the minimum total distance.\n\n## Part 2\n\nUse a multi-source breadth-first search from all shelters to find the distance from each tile to its nearest shelter. Search sorted robot-position states, using the largest nearest-shelter distance as a lower bound on remaining instructions. For each broadcast direction, move robots from front to back.",
+  "tags": ["grid", "bfs", "backtracking", "state-space-search", "shortest-path"],
+  "stars": 2
+}

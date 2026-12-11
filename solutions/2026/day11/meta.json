@@ -1,0 +1,7 @@
+{
+  "title": "Sprawling Warehouse",
+  "description": "Interpret warehouse instructions and find every location for an item.",
+  "writeup": "## Approach\n\nParse each instruction into forward and backward functions.\n\n## Part 1\n\nStart the rules at 2026 and apply the forward rules in order.\n\n## Part 2\n\nStart with the possible answer intervals containing only 2026 and apply the backward functions in reverse order. For each instruction, find the inputs that produce all the possible outputs. Merge overlapping or adjacent intervals and count their integer values.",
+  "tags": ["parsing", "simulation", "intervals", "reverse-search"],
+  "stars": 2
+}
